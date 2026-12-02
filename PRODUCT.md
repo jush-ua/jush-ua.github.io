@@ -14,7 +14,7 @@ Joshua Urrea's developer portfolio presents his student projects, technical inte
 Full Stack Developer | AI/ML | Computer Vision | Web & Mobile Development. Based in the Philippines. No invented experience, proficiency rankings, validated performance, or finished-product claims.
 
 ## Capabilities and Constraints
-Static GitHub Pages at https://jush-ua.github.io/. Plain HTML/CSS/JavaScript, a dependency-free static build, and automatic GitHub Pages deployment on pushes to main. User explicitly authorized committing, pushing, and publishing the portrait integration. Current projects have no verified public repository links. AFAIK capabilities remain planned. TanikaLaya is non-clinical, human-in-the-loop work in development.
+Static GitHub Pages at https://jush-ua.github.io/. Plain HTML/CSS/JavaScript, a dependency-free static build, and automatic GitHub Pages deployment on pushes to main. User explicitly authorized committing, pushing, and publishing the portrait integration. Current projects have no verified public repository links. AFAIK capabilities remain planned. TanikaLaya is a completed, non-clinical, human-in-the-loop thesis project.
 
 ## Brand Commitments
 Original Persona-inspired typography, angular composition, charcoal, vibrant red, off-white, and restrained electric blue. No game artwork, characters, logos, or music.
