@@ -945,6 +945,15 @@ details > p {
 .about-copy {
   padding: 1rem 0;
 }
+.resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+.resume-actions .action {
+  gap: 1rem;
+}
 .about-copy h2 {
   margin-bottom: 2rem;
 }
